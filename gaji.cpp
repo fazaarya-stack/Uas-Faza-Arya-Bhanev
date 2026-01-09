@@ -28,7 +28,7 @@ public:
     }
 };
 
-int main() {   // ⬅️ HARUS ADA & TIDAK BOLEH DI DALAM CLASS
+int main() {   
     int menu;
     int jumlahPegawai = 0;
     Pegawai *p = nullptr;
@@ -58,5 +58,5 @@ int main() {   // ⬅️ HARUS ADA & TIDAK BOLEH DI DALAM CLASS
     } while (menu != 3);
 
     delete[] p;
-    return 0; // ⬅️ WAJIB
+    return 0; 
 }
